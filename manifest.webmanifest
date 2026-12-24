@@ -1,0 +1,20 @@
+{
+  "name": "青芽书桌 · SproutDesk",
+  "short_name": "青芽书桌",
+  "description": "温暖耐看的家庭学习陪伴与伙伴养成工作台",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F7F5EE",
+  "theme_color": "#3E8B6E",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
