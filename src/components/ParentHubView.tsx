@@ -1086,11 +1086,11 @@ export const ParentHubView: React.FC<ParentHubViewProps> = ({
                 className="rounded-2xl p-4 border space-y-2"
                 style={{ background: 'var(--bg-surface-soft)', borderColor: 'var(--border-subtle)' }}
               >
-                <div className="font-semibold text-sm">iPad / 苹果手机（Safari 浏览器）</div>
+                <div className="font-semibold text-sm">单文件离线版使用提示（电脑 / 安卓平板）</div>
                 <ol className="text-xs space-y-1.5 pl-4 list-decimal leading-relaxed" style={{ color: 'var(--ink-secondary)' }}>
-                  <li>用系统自带的 <strong>Safari 浏览器</strong> 打开本网站网址。</li>
-                  <li>点击顶部或底部的 <strong>「分享」方框带向上箭头图标</strong>。</li>
-                  <li>向下滑动菜单，点一下 <strong>「添加到主屏幕」</strong> → 点右上角「添加」即可。</li>
+                  <li>将 <strong>青芽书桌.html</strong> 固定保存在电脑桌面或平板固定文件夹，以后双击用 Edge / Chrome 打开即可，永久不依赖网络。</li>
+                  <li><strong>请不要随意挪动或改名这个文件</strong>，保持路径不变就能一直记住所有打卡和积分记录。</li>
+                  <li>如果电脑和平板两边换着用，点下方「一键导出备份」发微信，另一台点「导入备份恢复」即可同步。</li>
                 </ol>
               </div>
 
@@ -1098,11 +1098,11 @@ export const ParentHubView: React.FC<ParentHubViewProps> = ({
                 className="rounded-2xl p-4 border space-y-2"
                 style={{ background: 'var(--bg-surface-soft)', borderColor: 'var(--border-subtle)' }}
               >
-                <div className="font-semibold text-sm">Windows / Mac 电脑（Edge 或 Chrome）</div>
+                <div className="font-semibold text-sm">线上网页版添加到桌面（Edge / Chrome / Safari）</div>
                 <ol className="text-xs space-y-1.5 pl-4 list-decimal leading-relaxed" style={{ color: 'var(--ink-secondary)' }}>
-                  <li>打开本网站后，看浏览器地址栏最右侧的 <strong>「安装应用」小图标</strong>（电脑加向下箭头）。</li>
-                  <li>点击它并选 <strong>「安装」</strong>，桌面就会自动出现「青芽书桌」快捷方式。</li>
-                  <li>以后双击桌面图标就能全屏打开，不再受其他网页标签打扰。</li>
+                  <li>Windows / Mac 电脑打开网址后，点地址栏最右侧的 <strong>「安装应用」小图标</strong> →「安装」。</li>
+                  <li>安卓平板用 Edge / Chrome 打开后，点右上角菜单 <strong>「添加到主屏幕」</strong>。</li>
+                  <li>iPad 用 Safari 打开后，点分享图标 → <strong>「添加到主屏幕」</strong> 即可离线秒开。</li>
                 </ol>
               </div>
             </div>
